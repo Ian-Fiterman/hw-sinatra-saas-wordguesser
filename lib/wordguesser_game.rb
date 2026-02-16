@@ -44,8 +44,10 @@ class WordGuesserGame
   end
 
   def check_win_or_lose
+    # check if all letters guessed
     if word_with_guesses == @word
       :win
+    # check if too many wrong guesses
     elsif @wrong_guesses.length >= 7
       :lose
     else
